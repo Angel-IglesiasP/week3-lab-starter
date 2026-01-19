@@ -1,6 +1,11 @@
+import { Delivery, School } from "./common";
+
 // TODO: Create a type for program ids, which should be strings
+type ProgramIds = string;
 
 // TODO: Create a type for credential types, which can either be "Diploma", "Degree", or "Certificate"
+
+type CredentialTypes = "Diploma" | "Degree" | "Certificate";
 
 // TODO: Create an interface for programs
 // The interface should include the following properties:
@@ -13,5 +18,16 @@
 // an optional delivery method (hint: use the Delivery type from common.ts)
 // an optional array of career paths
 // an optional note
+
+interface Programs {
+  id: ProgramIds;
+  name: string;
+  credential: CredentialTypes;
+  school: School;
+  duration: number;
+  deliveryMethod: Delivery;
+  careerPaths: string[];
+  note: string;
+}
 
 export interface Program {}

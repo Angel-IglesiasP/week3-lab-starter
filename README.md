@@ -63,8 +63,8 @@ Form groups of **3–4 students**.
 
 Each person must fully own **one entity**:
 
-- Programs
-- Courses
+- Programs - Angel
+- Courses - Naila
 - Instructors / Staff
 - Students
 
@@ -78,9 +78,9 @@ You are responsible for **everything related to your entity**:
 
 ## Git Workflow (High Level)
 
-1. **One person** in your group forks the repository on GitHub
-2. Everyone else clones **that fork**
-3. Each person creates their **own branch** for their entity
+1. **One person** in your group forks the repository on GitHub X
+2. Everyone else clones **that fork** X
+3. Each person creates their **own branch** for their entity X
 4. You commit only your own work (comitting after each step is recommended)
 5. You merge everyone’s work together at the end
 
